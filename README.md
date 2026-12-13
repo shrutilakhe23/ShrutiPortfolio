@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # ShrutiPortfolio
 
 A responsive React + Vite personal portfolio starter.
