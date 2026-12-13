@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Shruti Lakhe — Developer Space Portfolio
 
 A responsive React + Vite personal portfolio starter.
@@ -49,3 +50,7 @@ The current form uses a `mailto:` fallback. It opens the visitor's email applica
 
 ## Deploy
 Import this repository into Vercel. Framework preset: Vite. Build command: `npm run build`. Output directory: `dist`.
+=======
+# ShrutiPortfolio
+My personal portfolio website, built with React.js and Vite, where I showcase my skills, projects, education, and journey as a developer. Designed with a clean black space theme, interactive sections, and a responsive layout.
+>>>>>>> 5f0653a681d2424418d93a24b2ebb539298f7237
