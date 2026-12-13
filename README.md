@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# Shruti Lakhe — Developer Space Portfolio
+# ShrutiPortfolio
 
 A responsive React + Vite personal portfolio starter.
 
