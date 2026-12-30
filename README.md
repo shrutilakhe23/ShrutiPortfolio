@@ -1,22 +1,38 @@
 <!-- SHRUTI LAKHE | SDE PROFILE -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:111827&height=245&section=header&text=SHRUTI%20LAKHE&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=SOFTWARE%20DEVELOPMENT%20ENGINEER%20%7C%20JAVA%20%7C%20FULL%20STACK&descSize=15&descAlignY=59"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B0F14&height=125&section=header&text=SHRUTI%20LAKHE&fontSize=48&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Shruti Lakhe - Software Developer"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=67E8F9&center=true&vCenter=true&width=780&lines=Java+%7C+Spring+Boot+%7C+Backend+Engineering;Full-Stack+Web+Application+Development;REST+APIs+%7C+Databases+%7C+Authentication;Data+Structures+%26+Problem+Solving;Design.+Develop.+Debug.+Improve." alt="Software engineering focus"/>
+</div>
 
-<br/>
+<img align="right" alt="Developer coding animation" width="300" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif"/>
 
-<a href="https://github.com/shrutilakhe23"><img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<h3>Hi there 👋 I'm Shruti Lakhe</h3>
+
+**Aspiring Software Development Engineer | Java Backend | Full-Stack Development**
+
+I build practical applications and strengthen my software engineering fundamentals through hands-on development and problem solving.
+
+- 🔭 Building applications with **Java, Spring Boot, React and the MERN stack**.
+- 🌱 Focused on **backend engineering, REST APIs, databases and DSA**.
+- 💡 Interested in writing maintainable code and understanding systems end to end.
+- 🤝 Open to collaboration, learning and entry-level software engineering opportunities.
+
+<br clear="right"/>
+
+<div align="center">
+
+<a href="https://github.com/shrutilakhe23"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/shrutilakhe/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://leetcode.com/u/lakheshruti013/"><img src="https://img.shields.io/badge/LeetCode-F59E0B?style=for-the-badge&logo=leetcode&logoColor=111827" alt="LeetCode"/></a>
-<a href="mailto:lakheshruti576@gmail.com"><img src="https://img.shields.io/badge/Email-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://leetcode.com/u/lakheshruti013/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+<a href="mailto:lakheshruti576@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-<br/><br/>
-**I build software, solve problems, and turn concepts into working applications.**
 </div>
 
 ---
+
+
 
 ## 👩‍💻 Professional Summary
 
@@ -148,6 +164,14 @@ A responsive portfolio application presenting my technical profile, education, p
 <img src="https://img.shields.io/badge/Relational%20Data%20Modelling-2563EB?style=flat-square"/>
 <img src="https://img.shields.io/badge/Exception%20Handling-9333EA?style=flat-square"/>
 <img src="https://img.shields.io/badge/API%20Testing-16A34A?style=flat-square"/>
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=shrutilakhe23&theme=onedark&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub profile trophies"/>
 </div>
 
 ---
