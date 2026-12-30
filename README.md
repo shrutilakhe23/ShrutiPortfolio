@@ -1,7 +1,7 @@
 <!-- SHRUTI LAKHE | SDE PROFILE -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,35:172554,70:4C1D95,100:0891B2&height=245&section=header&text=SHRUTI%20LAKHE&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=SOFTWARE%20DEVELOPMENT%20ENGINEER%20%7C%20JAVA%20%7C%20FULL%20STACK&descSize=15&descAlignY=59"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:111827&height=245&section=header&text=SHRUTI%20LAKHE&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=SOFTWARE%20DEVELOPMENT%20ENGINEER%20%7C%20JAVA%20%7C%20FULL%20STACK&descSize=15&descAlignY=59"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=67E8F9&center=true&vCenter=true&width=780&lines=Java+%7C+Spring+Boot+%7C+Backend+Engineering;Full-Stack+Web+Application+Development;REST+APIs+%7C+Databases+%7C+Authentication;Data+Structures+%26+Problem+Solving;Design.+Develop.+Debug.+Improve." alt="Software engineering focus"/>
 
@@ -217,7 +217,7 @@ My engineering education and software development training have helped me build 
 <br/><br/>
 **Open to learning, collaboration and entry-level software engineering opportunities.**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,45:4C1D95,100:080B16&height=115&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:111827&height=115&section=footer"/>
 
 **© 2026 Shruti Lakhe · Design. Develop. Debug. Improve.**
 </div>
